@@ -98,3 +98,5 @@ class MusicUtils {
      return this.audio?.currentTime || 0; 
    } 
 }
+
+export default MusicUtils;
